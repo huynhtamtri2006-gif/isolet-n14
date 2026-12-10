@@ -9,6 +9,7 @@
 | [scikit-learn: Validation curves](https://scikit-learn.org/stable/modules/learning_curve.html) | Đọc đường train/validation khi đổi siêu tham số | Đường cong kNN |
 | [GitHub CLI](https://cli.github.com/manual/) | Lệnh tạo repository, Issues, Projects | Script publish và hướng dẫn |
 | [GitHub Projects API](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-api-to-manage-projects) | Trường trạng thái và item trong Projects v2 | Bootstrap Project |
+| [actions/checkout](https://github.com/actions/checkout), [actions/setup-python](https://github.com/actions/setup-python) | Phiên bản major v7 theo hướng dẫn chính thức tại lúc kiểm tra | Workflow CI (chưa chạy trên GitHub) |
 | [GitHub: Large files](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) | Giới hạn file và lựa chọn LFS/lưu ngoài | Chính sách dữ liệu |
 
 Nguồn tiếng Anh đáp ứng yêu cầu có ít nhất một tài liệu tiếng Anh. Báo cáo cuối

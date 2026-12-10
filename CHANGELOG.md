@@ -12,6 +12,8 @@ Chỉ ghi thay đổi có thật; ngày dùng theo Asia/Bangkok.
 - Loại đề gốc có danh sách lớp, môi trường, dữ liệu thô, mô hình và tài liệu riêng tư khỏi Git.
 - Chạy thật EDA, ba mô hình trên toàn bộ ISOLET và đường cong kNN; công bố artifact và provenance.
 - Hoàn tất 50 lần fit gom cụm (hai thuật toán, năm số cụm, năm tập 4/5), công bố chỉ số và bảng chữ–cụm.
+- Kiểm tra bản clone cục bộ khác thư mục: 12/12 tests và audit toàn bộ dữ liệu thành công.
+- Cập nhật workflow theo actions/checkout và actions/setup-python v7; CI trực tuyến chờ sau push.
 
 Trạng thái kiểm chứng thực tế được cập nhật trong `docs/verification.md` và
 `results/published/README.md`; không coi tính năng có mã là đã hoàn thành nghiên cứu.

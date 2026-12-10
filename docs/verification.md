@@ -42,7 +42,22 @@ riêng tư bị loại khỏi Git. Danh tính commit dùng username GitHub/norep
 cung cấp, không dùng email cá nhân cấu hình trước đó. Bộ quét chữ ký không thay thế
 việc review diff thủ công.
 
-Đang hoàn tất commit và kiểm tra checkout khác thư mục; ghi kết quả sau khi chạy.
+Đã tạo commit khởi tạo thật `267b333` và clone bằng Git vào một thư mục khác.
+Kiểm tra module import trỏ đúng mã trong clone, 12/12 tests pass, audit tái chạy
+trên toàn bộ dữ liệu bằng đường dẫn `--data` và cho cùng thống kê. Kiểm tra này
+dùng lại môi trường `.venv` đã cài sạch, `PYTHONPATH` trỏ `src/` của clone; không
+coi là đã cài trên máy hay hệ điều hành thứ hai. Bộ quét trên clone kiểm tra 107
+file, khoảng 1 MiB, không khớp chữ ký bí mật. CI Actions được cập nhật theo phiên
+bản v7 trong tài liệu chính thức; CI trực tuyến vẫn cần kiểm tra sau push.
+
+`origin` đã cấu hình là `https://github.com/huynhtamtri2006-gif/isolet-n14.git`;
+đây là đích dự kiến, chưa chứng minh repository trực tuyến tồn tại. Nhánh `main`,
+`develop`, `feature/data-audit`, `feature/classification`, `feature/clustering`
+được chuẩn bị từ cùng bản khởi tạo đã kiểm chứng, không có lịch sử công việc giả.
+
+Git ownership khác nhau giữa sandbox và tài khoản máy được xử lý bằng ngoại lệ
+`safe.directory` riêng tiến trình cho đúng checkout/.git, không đổi cấu hình Git
+toàn máy và không đổi quyền truy cập thư mục.
 
 ## Chưa thực hiện / cần nhóm bổ sung
 
