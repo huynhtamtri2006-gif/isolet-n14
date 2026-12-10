@@ -1,0 +1,56 @@
+# Kiểm chứng và trạng thái bàn giao
+
+Ngày làm việc: 2026-12-10, Asia/Bangkok.
+
+## Hiện trạng ban đầu
+
+Chỉ có PDF đề bài 102.764 byte và thư viện tạm đọc PDF từ phiên trước.
+Không có mã nguồn, dataset, mô hình, notebook, web demo hoặc Git repository.
+Không có logic đang hoạt động bị thay đổi. Đề PDF giữ nguyên và không commit.
+
+## Quyết định do người dùng xác nhận
+
+- Tên `isolet-n14`; chủ repo `huynhtamtri2006-gif`.
+- Đồng ý Public sau kiểm tra.
+- MIT cho mã nguồn do nhóm viết.
+- Nhóm hiện có Huỳnh Tâm Trí và Cao Minh Luân; username của Luân bổ sung sau.
+
+## Đã kiểm chứng
+
+| Hạng mục | Bằng chứng thực tế |
+|---|---|
+| Môi trường sạch | Tạo `.venv`, cài requirements và `pip install -e .` thành công; `pip check` không có phụ thuộc lỗi |
+| Python và nền tảng | Windows, Python 3.14.7; bản khóa dependency trong requirements-lock.txt |
+| ISOLET | OpenML data ID 300, version 1; đúng 7797 × 617, 26 lớp; CSV 31,11 MiB |
+| Kiểm kê | Không khuyết/trùng tính cả nhãn; 298–300 mẫu/lớp; không xóa mẫu |
+| EDA | 7 loại biểu đồ, bảng kiểm kê 617 cột và 285 cặp tương quan tuyệt đối >0,9 |
+| Phân lớp | 3 mô hình × 5 fold và holdout 80/20; có bảng từng fold, SD, thời gian và OOF |
+| Validation curve | 7 giá trị k × 5 fold, chỉ trên phần train của holdout |
+| Gom cụm | 2 thuật toán × 5 số cụm × 5 tập 4/5, 50 lần fit hoàn tất |
+| Kiểm thử | 12/12 unittest thành công; gồm data/pipeline/CV và các chốt an toàn GitHub bằng mock |
+| Cú pháp | compileall cho src/scripts/tests thành công; các lệnh nghiên cứu đều chạy thực tế |
+| GitHub dry run | In đúng kế hoạch 12 Issues, 5 Milestones và 4 trạng thái; không gọi mạng trong chế độ mặc định |
+
+Artifact đầy đủ và giới hạn khoa học tại [results/published](../results/published/README.md).
+Thư mục published chỉ nhận lần chạy full có completed.json; không lấy output đang ghi dở.
+Đây là kết quả baseline mới tạo, không phải báo cáo học phần đã được nhóm nghiệm thu.
+
+## Kiểm tra Git và công bố
+
+PDF gốc giữ nguyên; môi trường, công cụ tạm, raw dataset, cache, mô hình và tài liệu
+riêng tư bị loại khỏi Git. Danh tính commit dùng username GitHub/noreply do chủ repo
+cung cấp, không dùng email cá nhân cấu hình trước đó. Bộ quét chữ ký không thay thế
+việc review diff thủ công.
+
+Đang hoàn tất commit và kiểm tra checkout khác thư mục; ghi kết quả sau khi chạy.
+
+## Chưa thực hiện / cần nhóm bổ sung
+
+- Người dùng chọn tự đăng nhập và publish bằng lệnh Terminal; chưa tạo repo trực tuyến,
+  chưa push, chưa tạo Issues/Milestones/Project thật. Script API chưa được thử với tài khoản thật.
+- CI Windows/Linux được cấu hình, chưa chạy trên GitHub; chưa bật branch protection.
+- Chưa có web demo hoặc mô hình suy luận đã lưu.
+- Chưa có báo cáo PDF, hồ sơ họp/phân công XLSX/đánh giá chéo thực tế; mẫu không phải dữ liệu đã xảy ra.
+- Username của Luân và hạn nộp chưa có. Phân công là đề xuất chờ nhóm nhận việc.
+- Cần xác nhận với giảng viên cách đánh giá gom cụm, danh sách nhóm hai người,
+  và hoàn thiện diễn giải biểu đồ/nghiên cứu. Chưa đánh giá người nói hoàn toàn mới.

@@ -1,0 +1,63 @@
+{
+  "created_at_utc": "2026-12-10T15:04:29.560541+00:00",
+  "command": "audit",
+  "scope": "full_dataset",
+  "samples": 7797,
+  "features": 617,
+  "python": "3.14.7",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "config": {
+    "dataset": {
+      "name": "isolet",
+      "version": 1,
+      "expected_samples": 7797,
+      "expected_features": 617,
+      "expected_classes": 26
+    },
+    "seed": 42,
+    "cv_folds": 5,
+    "test_size": 0.2,
+    "n_jobs": 1,
+    "native_threads": 2,
+    "classifiers": {
+      "logistic_regression": {
+        "C": 1.0,
+        "max_iter": 2000
+      },
+      "knn": {
+        "n_neighbors": 5
+      },
+      "random_forest": {
+        "n_estimators": 200,
+        "min_samples_leaf": 1
+      }
+    },
+    "validation_neighbors": [
+      1,
+      3,
+      5,
+      9,
+      15,
+      25,
+      41
+    ],
+    "cluster_counts": [
+      10,
+      15,
+      20,
+      26,
+      30
+    ],
+    "silhouette_sample_size": 1500
+  },
+  "data_sha256": "bbbcca3047d0f53793aec6758d029be4d69c656eb6b77f99f4d593e519c8a18b",
+  "notes": "Fixed baseline parameters; no hyperparameter optimization performed."
+}

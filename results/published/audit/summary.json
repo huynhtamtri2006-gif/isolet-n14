@@ -1,0 +1,16 @@
+{
+  "samples": 7797,
+  "features": 617,
+  "classes": 26,
+  "missing_cells": 0,
+  "rows_with_missing": 0,
+  "duplicate_rows_including_target": 0,
+  "constant_features": 0,
+  "iqr_flagged_cells": 124512,
+  "rows_with_any_iqr_flag": 7534,
+  "rows_removed": 0,
+  "outlier_policy": "Flag for inspection only; no unsupported deletion of acoustic observations.",
+  "class_count_min": 298,
+  "class_count_max": 300,
+  "imbalance_ratio_max_min": 1.0067114093959733
+}

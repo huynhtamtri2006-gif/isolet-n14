@@ -1,0 +1,9 @@
+{
+  "features": [
+    "f419",
+    "f395"
+  ],
+  "ranking_scope": "fixed 80% stratified training partition",
+  "criterion": "highest ANOVA F, then next ranked feature with abs(full-data correlation) < 0.9",
+  "use": "exploratory visualization only; classifiers retain all features"
+}

@@ -1,0 +1,6 @@
+{
+  "evaluation": "Transductive refits on five 4/5 subsets, not held-out predictive CV.",
+  "label_usage": "Stratification and post-hoc ARI/NMI/crosstabs only; never in clustering fit.",
+  "selection": "Compare internal metrics and runtime across k; ARI/NMI are post-hoc, not a k selector.",
+  "warning": "Cluster identifiers are arbitrary; compare distributions, not numeric IDs across refits."
+}

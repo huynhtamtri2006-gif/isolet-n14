@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isolet-n14"
+version = "0.1.0"
+description = "Reproducible ISOLET classification and clustering experiments for Group 17, N14"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = "MIT"
+dynamic = ["dependencies"]
+
+[project.scripts]
+isolet = "isolet_n14.cli:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,25 @@
+name: Công việc đề tài
+description: Nhiệm vụ có đầu ra và tiêu chí nghiệm thu
+title: "[TASK] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Mục tiêu và yêu cầu trong đề
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Đầu ra và tiêu chí nghiệm thu
+      placeholder: Đường dẫn file, lệnh chạy, bằng chứng kiểm tra
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Người nhận việc và người review
+  - type: input
+    id: deadline
+    attributes:
+      label: Hạn đã thống nhất (chưa có thì ghi chưa chốt)

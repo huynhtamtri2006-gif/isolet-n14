@@ -1,0 +1,17 @@
+# Changelog
+
+Chỉ ghi thay đổi có thật; ngày dùng theo Asia/Bangkok.
+
+## 0.1.0 — 2026-12-10
+
+- Khởi tạo từ thư mục chỉ có đề bài PDF; không có mã nguồn hay mô hình cũ để chuyển đổi.
+- Thêm CLI tải ISOLET, kiểm kê, EDA, ba baseline phân lớp, validation curve và hai thuật toán gom cụm.
+- Thêm cấu hình, provenance, kiểm thử offline và workflow CI Windows/Linux.
+- Thêm tài liệu phân tích đề, quy tắc đóng góp, kế hoạch 12 Issues/5 Milestones và script GitHub.
+- Áp dụng MIT cho mã nguồn theo chấp thuận của chủ repository.
+- Loại đề gốc có danh sách lớp, môi trường, dữ liệu thô, mô hình và tài liệu riêng tư khỏi Git.
+- Chạy thật EDA, ba mô hình trên toàn bộ ISOLET và đường cong kNN; công bố artifact và provenance.
+- Hoàn tất 50 lần fit gom cụm (hai thuật toán, năm số cụm, năm tập 4/5), công bố chỉ số và bảng chữ–cụm.
+
+Trạng thái kiểm chứng thực tế được cập nhật trong `docs/verification.md` và
+`results/published/README.md`; không coi tính năng có mã là đã hoàn thành nghiên cứu.

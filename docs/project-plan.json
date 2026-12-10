@@ -1,0 +1,102 @@
+{
+  "labels": [
+    {"name": "data", "color": "1D76DB", "description": "Thu thap va kiem ke du lieu"},
+    {"name": "experiment", "color": "5319E7", "description": "Thi nghiem va danh gia"},
+    {"name": "documentation", "color": "0075CA", "description": "Bao cao va tai lieu"},
+    {"name": "quality", "color": "0E8A16", "description": "Kiem thu, tai lap va bao mat"},
+    {"name": "coordination", "color": "FBCA04", "description": "Phan cong va to chuc nhom"}
+  ],
+  "milestones": [
+    {"title": "M1 - Repository va du lieu", "description": "Review bo khung, tai ISOLET, doi chieu va kiem ke. Chua chot ngay den han."},
+    {"title": "M2 - EDA va tien xu ly", "description": "Hoan thien phan A, tuong quan va quyet dinh tien xu ly."},
+    {"title": "M3 - Phan lop va cau hoi N14", "description": "Ba ho thuat toan, CV 5 fold, holdout va validation curve."},
+    {"title": "M4 - Gom cum", "description": "Hai nguyen ly, chon so cum va phan tich cac chu doc giong nhau."},
+    {"title": "M5 - Bao cao va ban giao", "description": "Bao cao 15-20 trang, tai lap, tai lieu nhom va nop bai."}
+  ],
+  "issues": [
+    {
+      "id": "N14-01", "title": "Review bo khung repository va quy tac lam viec",
+      "description": "Mã và tài liệu ban đầu đã được chuẩn bị; cần thành viên review trước khi coi là sản phẩm nhóm hoàn tất.",
+      "milestone": "M1 - Repository va du lieu", "labels": ["quality", "coordination"],
+      "suggested_owner": "Huỳnh Tâm Trí; Cao Minh Luân review", "assignee": "huynhtamtri2006-gif",
+      "acceptance": ["Đọc README và CONTRIBUTING", "Kiểm tra commit không chứa dữ liệu riêng tư", "Thống nhất phân công và username của Luân"]
+    },
+    {
+      "id": "N14-02", "title": "Kiem chung nguon ISOLET va y nghia dac trung",
+      "description": "Đọc d.DESCR và nguồn UCI; viết lại bằng lời nhóm, không suy đoán ý nghĩa từng cột.",
+      "milestone": "M1 - Repository va du lieu", "labels": ["data", "documentation"],
+      "suggested_owner": "Cao Minh Luân (chưa có GitHub username)",
+      "acceptance": ["Đối chiếu 7797 x 617 và 26 lớp", "Giải thích ánh xạ nhãn 1..26", "Phân biệt ba mẫu thiếu với ô khuyết", "Ghi nguồn và quyền sử dụng dữ liệu"]
+    },
+    {
+      "id": "N14-03", "title": "Hoan thien EDA voi it nhat sau loai bieu do",
+      "description": "Review biểu đồ thật do audit tạo, bổ sung nhận xét có căn cứ cho từng hình.",
+      "milestone": "M2 - EDA va tien xu ly", "labels": ["data", "documentation"],
+      "suggested_owner": "Cao Minh Luân; Trí review mã",
+      "acceptance": ["Bảng kiểm kê đủ 617 cột", "Ít nhất 6 loại biểu đồ có trục và đơn vị", "Giải thích cách chọn hai đặc trưng scatter", "Nhận xét tách lớp và giới hạn hình 2D"]
+    },
+    {
+      "id": "N14-04", "title": "Review khuyet, ngoai lai va cac cap tuong quan manh",
+      "description": "Dùng inventory và high_correlation_pairs để quyết định tiền xử lý, ghi số bản ghi ảnh hưởng.",
+      "milestone": "M2 - EDA va tien xu ly", "labels": ["data", "quality"],
+      "suggested_owner": "Cao Minh Luân; Huỳnh Tâm Trí triển khai nếu cần",
+      "acceptance": ["Nêu rõ số ô khuyết và bản ghi bị thay đổi", "Không xóa mẫu chỉ vì cực trị chưa được xác minh", "Liệt kê r > 0.9 và tách tương quan nghịch mạnh", "Mọi biến đổi học được nằm trong pipeline"]
+    },
+    {
+      "id": "N14-05", "title": "Chay va phan tich ba ho mo hinh phan lop",
+      "description": "Chạy Logistic Regression, kNN và Random Forest với cùng cách chia, ghi provenance và thời gian.",
+      "milestone": "M3 - Phan lop va cau hoi N14", "labels": ["experiment"],
+      "suggested_owner": "Huỳnh Tâm Trí; Cao Minh Luân review", "assignee": "huynhtamtri2006-gif",
+      "acceptance": ["15 dòng metric của 3 mô hình x 5 fold", "Accuracy và Macro-F1 trung bình ± SD", "Có thời gian fit/predict", "Không dùng kết quả smoke làm kết quả cuối"]
+    },
+    {
+      "id": "N14-06", "title": "Tra loi so sanh holdout va CV 5 fold cua N14",
+      "description": "Phân tích chênh lệch điểm và độ dao động, không khẳng định CV luôn tăng accuracy.",
+      "milestone": "M3 - Phan lop va cau hoi N14", "labels": ["experiment", "documentation"],
+      "suggested_owner": "Huỳnh Tâm Trí soạn; Cao Minh Luân phản biện", "assignee": "huynhtamtri2006-gif",
+      "acceptance": ["Có bảng holdout so với CV cho từng mô hình", "Bàn độ lệch chuẩn theo điểm phần trăm", "Bàn khoảng cách train-validation", "Nêu giới hạn do cùng người nói có thể nằm ở hai phần"]
+    },
+    {
+      "id": "N14-07", "title": "Ve va giai thich validation curve",
+      "description": "Thay đổi k của kNN trên tập train cố định, hiển thị hai đường và độ lệch chuẩn.",
+      "milestone": "M3 - Phan lop va cau hoi N14", "labels": ["experiment"],
+      "suggested_owner": "Huỳnh Tâm Trí", "assignee": "huynhtamtri2006-gif",
+      "acceptance": ["Đường train và validation, đủ 5 fold", "Nhận xét dưới khớp/quá khớp theo kết quả thật", "Không dùng holdout chọn tham số", "Nếu tối ưu mô hình phải bổ sung đánh giá độc lập"]
+    },
+    {
+      "id": "N14-08", "title": "Chot cach danh gia gom cum voi giang vien",
+      "description": "Đề ghi CV cho mọi mô hình, trong khi Agglomerative là transductive. Phương án hiện tại đo nội tại trên năm tập 4/5 cần được xác nhận.",
+      "milestone": "M4 - Gom cum", "labels": ["coordination", "experiment"],
+      "suggested_owner": "Cao Minh Luân",
+      "acceptance": ["Ghi cách hiểu đã thống nhất", "Phân biệt chỉ số refit nội tại với dự đoán held-out", "Cập nhật phương pháp nếu giảng viên yêu cầu"]
+    },
+    {
+      "id": "N14-09", "title": "Gom cum va phan tich B C D E G P T",
+      "description": "So sánh K-Means và Agglomerative theo số cụm; đọc bảng tỷ lệ chữ-cụm.",
+      "milestone": "M4 - Gom cum", "labels": ["experiment", "documentation"],
+      "suggested_owner": "Cao Minh Luân phân tích; Huỳnh Tâm Trí hỗ trợ chạy",
+      "acceptance": ["Hai thuật toán, nội tại trung bình ± SD và thời gian", "Bàn cách chọn k; không ép 26 là tối ưu", "ARI/NMI chỉ dùng đối chiếu sau gom cụm", "Có kết luận dựa trên tỷ lệ của bảy chữ"]
+    },
+    {
+      "id": "N14-10", "title": "Viet bao cao 15-20 trang va trich dan",
+      "description": "Tổng hợp theo A-E, không chỉ chèn hình; mỗi hình có phân tích và mỗi tài liệu có ý đã vận dụng.",
+      "milestone": "M5 - Bao cao va ban giao", "labels": ["documentation"],
+      "suggested_owner": "Cao Minh Luân tổng hợp; Huỳnh Tâm Trí review kết quả",
+      "acceptance": ["15-20 trang đúng bố cục", "Ít nhất ba tài liệu, có tiếng Anh", "Mọi hình/bảng có số hiệu và được nhắc trong chữ", "Khai báo AI và giải thích được mã"]
+    },
+    {
+      "id": "N14-11", "title": "Bien ban hop, phan cong va danh gia cheo",
+      "description": "Chỉ ghi cuộc họp và đóng góp thật; không đưa đánh giá chéo hoặc thông tin liên hệ lên GitHub.",
+      "milestone": "M5 - Bao cao va ban giao", "labels": ["coordination"],
+      "suggested_owner": "Cả Huỳnh Tâm Trí và Cao Minh Luân",
+      "acceptance": ["Có biên bản họp thực tế", "Có phan_cong.xlsx với hạn đã thống nhất", "Phiếu đánh giá chéo nộp riêng", "Xác nhận lại danh sách nhóm hai người với giảng viên nếu cần"]
+    },
+    {
+      "id": "N14-12", "title": "Kiem tra clone sach va dong goi nop bai",
+      "description": "Chạy lại ở thư mục khác; kiểm tra dữ liệu, dependency và bản ZIP đúng quy định.",
+      "milestone": "M5 - Bao cao va ban giao", "labels": ["quality"],
+      "suggested_owner": "Huỳnh Tâm Trí; Cao Minh Luân kiểm tra chéo", "assignee": "huynhtamtri2006-gif",
+      "acceptance": ["Clone mới cài và chạy CLI thành công", "CI Windows/Linux được kiểm tra sau khi push", "Không có file >100 MiB hoặc secrets", "Có baocao.pdf, ma_nguon, bien_ban_hop.pdf, phan_cong.xlsx trong gói nộp"]
+    }
+  ]
+}

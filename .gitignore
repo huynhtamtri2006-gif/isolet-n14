@@ -1,0 +1,57 @@
+# Environments, local utilities and caches
+.venv/
+venv/
+.codex_pdf_tools/
+.tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+*.pem
+*.key
+*credentials*.json
+*token*.txt
+
+# Assignment PDF contains the class roster: keep the original locally.
+/*.pdf
+docs/private/
+submission/
+*.zip
+
+# Downloaded data, trained models and experimental scratch runs
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/README.md
+results/runs/*
+!results/runs/.gitkeep
+.github-state.json
+
+# Large binary artifacts belong in Releases/external storage after review.
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.h5
+*.pt
+*.pth
