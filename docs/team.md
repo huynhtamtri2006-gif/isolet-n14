@@ -10,6 +10,16 @@ Thông tin thành viên được chủ repository xác nhận ngày 2026-12-10.
 Phần việc là đề xuất quản lý, chưa phải xác nhận hai thành viên đã nhận hoặc hoàn tất.
 Không tự gán tài khoản của người có tên giống Luân. Bổ sung username bằng PR khi có.
 
+## Hướng dẫn riêng cho từng gói nhiệm vụ
+
+Cập nhật 2026-12-11: đã tạo [lộ trình làm đủ hai phần](tasks/README.md),
+[gói Huỳnh Tâm Trí](tasks/huynh-tam-tri.md) và
+[gói trước đây đề xuất cho Cao Minh Luân](tasks/cao-minh-luan.md).
+Theo yêu cầu hiện tại, Trí muốn học và thực hiện cả hai gói. Tên gói không xác
+nhận Luân đã nhận hay làm xong; người thực hiện thực tế phải được ghi đúng khi
+lập báo cáo, biên bản và bảng phân công. Hướng dẫn này không tự sửa phân công
+hoặc trạng thái của các Issues đã tạo trên GitHub.
+
 | Mốc | Điều kiện hoàn thành | Hạn |
 |---|---|---|
 | M1 | Review repository, tải và đối chiếu ISOLET | Chưa chốt |

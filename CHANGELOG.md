@@ -2,6 +2,14 @@
 
 Chỉ ghi thay đổi có thật; ngày dùng theo Asia/Bangkok.
 
+## Chưa phát hành — 2026-12-11
+
+- Đối chiếu lại PDF N14, mã và artifact đã có; tạo hai file nhiệm vụ riêng cùng lộ trình làm đủ hai gói.
+- Thêm dàn ý báo cáo 15–20 trang, checklist nghiệm thu và liên kết từ README/phân công chung.
+- Làm rõ việc còn thiếu: vùng dưới khớp trên validation curve, cách đánh giá gom cụm và hồ sơ cuối.
+- Tổng hợp lại số liệu đã có qua năm lượt gom cụm; không huấn luyện lại hoặc thay số liệu baseline.
+- Cập nhật trạng thái GitHub đã kiểm tra và phân biệt kế hoạch phân công với đóng góp thực tế.
+
 ## 0.1.0 — 2026-12-10
 
 - Khởi tạo từ thư mục chỉ có đề bài PDF; không có mã nguồn hay mô hình cũ để chuyển đổi.
