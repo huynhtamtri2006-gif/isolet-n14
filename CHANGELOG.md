@@ -4,6 +4,9 @@ Chỉ ghi thay đổi có thật; ngày dùng theo Asia/Bangkok.
 
 ## Chưa phát hành — 2026-12-11
 
+- Thêm notebook làm thử L1–L2 có 8 ô mã được thực thi thật, output bảng và biểu đồ inline.
+- Thêm requirements Jupyter tùy chọn, kernel `.venv` tên `Python (ISOLET N14)` và hướng dẫn chạy lại.
+
 - Đối chiếu lại PDF N14, mã và artifact đã có; tạo hai file nhiệm vụ riêng cùng lộ trình làm đủ hai gói.
 - Thêm dàn ý báo cáo 15–20 trang, checklist nghiệm thu và liên kết từ README/phân công chung.
 - Làm rõ việc còn thiếu: vùng dưới khớp trên validation curve, cách đánh giá gom cụm và hồ sơ cuối.

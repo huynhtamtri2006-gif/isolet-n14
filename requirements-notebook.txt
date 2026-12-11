@@ -1,0 +1,6 @@
+# Optional local Jupyter environment for the teaching notebooks.
+-r requirements.txt
+ipykernel>=6.29,<8
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+notebook>=7.3,<8

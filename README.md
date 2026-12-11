@@ -54,7 +54,7 @@ isolet-n14/
 │   └── cli.py               # Điểm chạy dùng chung
 ├── data/{raw,processed}/    # Dữ liệu cục bộ; Git bỏ qua nội dung
 ├── models/                  # Mô hình tương lai; hiện chưa phát hành mô hình
-├── notebooks/               # Hướng dẫn notebook; chưa có notebook gốc
+├── notebooks/               # Notebook học từng bước, có output thật và kernel Python
 ├── web/                     # Trạng thái web demo; chưa triển khai
 ├── results/
 │   ├── runs/                # Lần chạy cục bộ, không ghi đè, không commit
@@ -150,6 +150,21 @@ ghi rõ phạm vi. Không có dữ liệu được tạo giả để đưa vào 
 Hiện **chưa có web demo**, API hoặc mô hình suy luận đã lưu nên chưa có lệnh chạy
 web. [Phạm vi demo tương lai](web/README.md) là nhập 617 đặc trưng đúng schema.
 Nhận âm thanh WAV cần thiết kế bộ trích xuất tương ứng trước; CLI hiện không nhận WAV.
+
+### Jupyter Notebook làm thử
+
+[01_isolet_data_intro.ipynb](notebooks/01_isolet_data_intro.ipynb) có **8 ô mã đã
+chạy và lưu output thật**, bảng kiểm kê/phân bố lớp và một biểu đồ cột inline.
+Đây là phần đầu L1–L2; các thí nghiệm phân lớp/gom cụm tiếp tục dùng CLI hiện có.
+
+Trên máy đã cấu hình Jupyter/kernel của dự án:
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook notebooks/01_isolet_data_intro.ipynb
+```
+
+Chọn **Python (ISOLET N14)**. Cài lại kernel hoặc chạy trên máy khác theo
+[hướng dẫn notebook](notebooks/README.md), dùng `requirements-notebook.txt`.
 
 ## Kết quả và hình ảnh thực tế
 
