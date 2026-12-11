@@ -1,7 +1,9 @@
 # Đưa repository lên GitHub
 
-Repo dự kiến: `huynhtamtri2006-gif/isolet-n14`. URL chỉ được coi là đã tạo khi
-GitHub trả về thành công; xem `docs/verification.md` về trạng thái phiên làm việc.
+Repo đã tạo: [huynhtamtri2006-gif/isolet-n14](https://github.com/huynhtamtri2006-gif/isolet-n14).
+Chủ repo đã publish thành công với `--skip-project`; hướng dẫn bootstrap dưới
+đây giữ lại để tái lập, không cần chạy lại chỉ để cập nhật tài liệu. Thay đổi mới
+nên đẩy lên nhánh riêng và tạo PR theo ruleset hiện có. Xem `docs/verification.md`.
 
 ## 1. Cài CLI và đăng nhập (PowerShell)
 

@@ -103,7 +103,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -m pip install -e .
 ```
 
-URL trên là đích dự kiến; lệnh clone chỉ dùng được sau khi repository được tạo.
+Repository tại URL trên đã được tạo và push thành công.
 Nếu đã có thư mục cục bộ thì bỏ hai dòng đầu. Có thể dùng `requirements-lock.txt`
 để tái lập đúng phiên bản đã kiểm tra trên Python 3.14/Windows; các Python khác
 dùng `requirements.txt` để bộ giải phụ thuộc chọn phiên bản tương thích.
@@ -223,6 +223,12 @@ Git scanner là heuristic và cần review diff thủ công. Xem [chính sách d
 | Cao Minh Luân | Nhóm trưởng theo đề | Bổ sung sau | Dữ liệu/EDA, phân tích gom cụm, tổng hợp báo cáo/hồ sơ nhóm |
 
 Danh sách hai người do chủ repo xác nhận; PDF ban đầu ghi ba người. [Chi tiết nhóm](docs/team.md).
+
+**Hướng dẫn nhiệm vụ:** [Lộ trình làm đủ cả hai phần](docs/tasks/README.md) ·
+[Gói Huỳnh Tâm Trí](docs/tasks/huynh-tam-tri.md) ·
+[Gói trước đây đề xuất cho Cao Minh Luân](docs/tasks/cao-minh-luan.md) ·
+[Dàn ý báo cáo](docs/report-outline.md).
+Các file là hướng dẫn công việc; đóng góp được ghi theo người thực hiện thật.
 Kế hoạch có **12 Issues, 5 Milestones**, trạng thái **To Do → In Progress → Review → Done**.
 Chưa có hạn nộp được xác nhận. Không có biên bản họp hoặc đánh giá đóng góp giả.
 

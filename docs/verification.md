@@ -1,6 +1,6 @@
 # Kiểm chứng và trạng thái bàn giao
 
-Ngày làm việc: 2026-12-10, Asia/Bangkok.
+Ngày khởi tạo: 2026-12-10. Đối chiếu lại: 2026-12-11, Asia/Bangkok.
 
 ## Hiện trạng ban đầu
 
@@ -50,8 +50,8 @@ coi là đã cài trên máy hay hệ điều hành thứ hai. Bộ quét trên 
 file, khoảng 1 MiB, không khớp chữ ký bí mật. CI Actions được cập nhật theo phiên
 bản v7 trong tài liệu chính thức; CI trực tuyến vẫn cần kiểm tra sau push.
 
-`origin` đã cấu hình là `https://github.com/huynhtamtri2006-gif/isolet-n14.git`;
-đây là đích dự kiến, chưa chứng minh repository trực tuyến tồn tại. Nhánh `main`,
+`origin` là `https://github.com/huynhtamtri2006-gif/isolet-n14.git`;
+repository Public đã được tạo và push thành công bằng tài khoản chủ repo. Nhánh `main`,
 `develop`, `feature/data-audit`, `feature/classification`, `feature/clustering`
 được chuẩn bị từ cùng bản khởi tạo đã kiểm chứng, không có lịch sử công việc giả.
 
@@ -61,11 +61,27 @@ toàn máy và không đổi quyền truy cập thư mục.
 
 ## Chưa thực hiện / cần nhóm bổ sung
 
-- Người dùng chọn tự đăng nhập và publish bằng lệnh Terminal; chưa tạo repo trực tuyến,
-  chưa push, chưa tạo Issues/Milestones/Project thật. Script API chưa được thử với tài khoản thật.
-- CI Windows/Linux được cấu hình, chưa chạy trên GitHub; chưa bật branch protection.
+- Người dùng đã tự đăng nhập và publish bằng Terminal với `--skip-project`;
+  repo Public, 12 Issues và 5 Milestones đã được kiểm tra thành công sau lần chạy.
+  Nhánh Git đã push; bước Projects không nằm trong lần publish thành công đó.
+- Đối chiếu API ngày 2026-12-11: 12 Issues vẫn OPEN, có ruleset Active tên
+  `protect-main-owner-merge`; chưa có lượt chạy CI trả về. Chưa nghiệm thu CI
+  Windows/Linux hoặc kiểm thử thực tế quyền merge bằng tài khoản thành viên.
 - Chưa có web demo hoặc mô hình suy luận đã lưu.
 - Chưa có báo cáo PDF, hồ sơ họp/phân công XLSX/đánh giá chéo thực tế; mẫu không phải dữ liệu đã xảy ra.
 - Username của Luân và hạn nộp chưa có. Phân công là đề xuất chờ nhóm nhận việc.
 - Cần xác nhận với giảng viên cách đánh giá gom cụm, danh sách nhóm hai người,
   và hoàn thiện diễn giải biểu đồ/nghiên cứu. Chưa đánh giá người nói hoàn toàn mới.
+
+## Hướng dẫn nhiệm vụ bổ sung ngày 2026-12-11
+
+Đã đối chiếu lại PDF 12 trang, mã nguồn và artifact. Bốn lần chạy công bố đều có
+completed.json; số dòng fold classification/curve/clustering lần lượt 15/35/50.
+Phần EDA có F=298 mẫu, M=299, lớp khác=300; 285 cặp r>0,9, không có r<−0,9.
+Không chạy lại mô hình hoặc thay số liệu baseline trong lần rà soát này.
+
+Tạo [hai file nhiệm vụ và lộ trình](tasks/README.md),
+[dàn ý báo cáo](report-outline.md). File nhiệm vụ là phân chia chuyên môn;
+không xác nhận đóng góp của Luân. Phần còn thiếu đáng chú ý là khảo sát vùng
+dưới khớp trên validation curve, cách hiểu CV gom cụm và hồ sơ nộp cuối.
+Các Issues trực tuyến không được tự động đổi nội dung/trạng thái trong lần này.
