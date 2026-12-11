@@ -4,6 +4,12 @@ Chỉ ghi thay đổi có thật; ngày dùng theo Asia/Bangkok.
 
 ## Chưa phát hành — 2026-12-11
 
+- Bổ sung bộ notebook 01–07: EDA, phân lớp train-only CV, so sánh ba mô hình,
+  validation curve mở rộng, gom cụm ban đầu và khảo sát số cụm trên năm tập con.
+- Lưu output thực thi và lời giải bằng cell Markdown; không trộn giao thức CV
+  của notebook với baseline CLI. Thư mục bản sao `file jupyter/` được Git bỏ qua.
+- Cập nhật README và hướng dẫn push/PR các notebook, giữ nguyên tham số baseline.
+
 - Thêm notebook làm thử L1–L2 có 8 ô mã được thực thi thật, output bảng và biểu đồ inline.
 - Thêm requirements Jupyter tùy chọn, kernel `.venv` tên `Python (ISOLET N14)` và hướng dẫn chạy lại.
 

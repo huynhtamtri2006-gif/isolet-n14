@@ -11,6 +11,8 @@ dist/
 .pytest_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+# Personal copies downloaded after viewing the canonical notebooks.
+/file jupyter/
 .DS_Store
 Thumbs.db
 *.tmp

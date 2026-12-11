@@ -151,11 +151,20 @@ Hiện **chưa có web demo**, API hoặc mô hình suy luận đã lưu nên ch
 web. [Phạm vi demo tương lai](web/README.md) là nhập 617 đặc trưng đúng schema.
 Nhận âm thanh WAV cần thiết kế bộ trích xuất tương ứng trước; CLI hiện không nhận WAV.
 
-### Jupyter Notebook làm thử
+### Bảy Jupyter Notebook thực hành
 
-[01_isolet_data_intro.ipynb](notebooks/01_isolet_data_intro.ipynb) có **8 ô mã đã
-chạy và lưu output thật**, bảng kiểm kê/phân bố lớp và một biểu đồ cột inline.
-Đây là phần đầu L1–L2; các thí nghiệm phân lớp/gom cụm tiếp tục dùng CLI hiện có.
+Các notebook trong `notebooks/` có output từ lần chạy thực tế và lời giải bằng
+cell Markdown. Mỗi file chạy độc lập từ đầu trong checkout đã cài môi trường.
+
+| Notebook | Nội dung |
+|---|---|
+| [01 — Kiểm kê](notebooks/01_isolet_data_intro.ipynb) | X/y, kiểu dữ liệu, khuyết/trùng, số mẫu và biểu đồ cột |
+| [02 — EDA](notebooks/02_isolet_eda.ipynb) | Histogram, boxplot, violin, scatter, heatmap; lý do chọn đặc trưng |
+| [03 — Phân lớp đầu tiên](notebooks/03_isolet_classification.ipynb) | Pipeline Logistic Regression, CV train-only và holdout |
+| [04 — So sánh ba mô hình](notebooks/04_isolet_model_comparison.ipynb) | Logistic Regression/kNN/Random Forest, điểm, thời gian, lỗi |
+| [05 — Validation curve](notebooks/05_isolet_validation_curve.ipynb) | 13 giá trị k của kNN, dấu hiệu overfit/underfit, giữ holdout ngoài khảo sát |
+| [06 — Gom cụm đầu tiên](notebooks/06_isolet_clustering_intro.ipynb) | Hai thuật toán tại k=26 trên một tập train, đối chiếu bảy chữ |
+| [07 — Khảo sát gom cụm](notebooks/07_isolet_clustering_study.ipynb) | Hai thuật toán × năm số cụm × năm tập con; mean ± SD và câu hỏi N14 |
 
 Trên máy đã cấu hình Jupyter/kernel của dự án:
 
@@ -165,6 +174,12 @@ Trên máy đã cấu hình Jupyter/kernel của dự án:
 
 Chọn **Python (ISOLET N14)**. Cài lại kernel hoặc chạy trên máy khác theo
 [hướng dẫn notebook](notebooks/README.md), dùng `requirements-notebook.txt`.
+
+Notebook 03–05 CV trên 80% train sau khi tách holdout, khác bảng baseline CLI bên
+dưới (CV trên toàn dữ liệu). Notebook 07 báo cáo chỉ số nội bộ trên các tập 4/5 đã
+fit, không phải CV dự đoán holdout. Lời giải Markdown phản ánh output đã lưu;
+đối chiếu và cập nhật số liệu nếu chạy lại. `file jupyter/` là bản sao cá nhân,
+không đưa lên GitHub. [Hướng dẫn tạo PR cho bảy notebook](docs/upload-notebooks.md).
 
 ## Kết quả và hình ảnh thực tế
 
