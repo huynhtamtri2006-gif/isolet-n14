@@ -2,6 +2,23 @@
 
 Ngày khởi tạo: 2026-12-10. Đối chiếu lại: 2026-12-11, Asia/Bangkok.
 
+## Bổ sung bộ notebook 01–07 — 2026-12-11
+
+- Bản chính trong `notebooks/`, output thực thi được lưu, lời giải dùng cell Markdown.
+- Notebook 03–04 chạy CV trên 80% train sau khi tách holdout, khác giao thức baseline
+  CLI CV trên toàn dữ liệu. Không trộn các bảng fold giữa hai giao thức.
+- Notebook 05 khảo sát 13 giá trị k đến 2401 trên train; k=15 đạt validation Accuracy
+  khoảng 89,71%, còn k=2401 có train/validation khoảng 47%, minh họa vùng underfit.
+- Notebook 06 là thử nghiệm hai thuật toán tại k=26 trên một tập train cố định.
+- Notebook 07 hoàn tất 50 fit mới với năm k và năm tập con, lưu CSV, cấu hình/hash/
+  phiên bản và completed.json. Sau bước fit, notebook có thể đọc lại artifact đã
+  khớp cấu hình/hash/phiên bản để tạo bảng và hình; output ghi rõ nguồn. Có thể buộc
+  fit mới bằng `reuse_completed_run=False`. Chỉ số gom cụm là nội bộ trên tập đã fit.
+- Kiểm thử offline sau các bổ sung: 12/12 thành công. Kiểm tra notebook và ứng viên
+  đưa lên Git được thực hiện cục bộ; chưa coi đây là GitHub Actions đã qua.
+- Bản sao `file jupyter/` được bỏ qua bởi Git. Không push, merge hoặc tạo PR trong
+  bước bàn giao này; chủ repo thực hiện theo `docs/upload-notebooks.md`.
+
 ## Hiện trạng ban đầu
 
 Chỉ có PDF đề bài 102.764 byte và thư viện tạm đọc PDF từ phiên trước.
